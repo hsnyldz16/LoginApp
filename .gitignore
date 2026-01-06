@@ -1,0 +1,30 @@
+## [Visual Studio / .NET Core]
+# Derleme çıktıları (Build artifacts)
+bin/
+obj/
+
+# Kullanıcıya özel VS ve VS Code dosyaları
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Yayınlama klasörü
+publish/
+
+# Veritabanı ve Geçici Dosyalar
+*.db
+*.sqlite
+*.log
+
+# NuGet Paketleri (Gerektiğinde restore edilir)
+*.nupkg
+packages/
+
+# İşletim sistemi dosyaları
+Thumbs.db
+.DS_Store
+
+# Hassas veriler (Opsiyonel: Eğer secrets kullanıyorsan)
+# appsettings.Development.json
